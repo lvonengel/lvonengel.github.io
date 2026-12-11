@@ -62,8 +62,8 @@ export default function RiverGauge() {
             {/* <h4 className="topic">PCB 3D Model</h4> */}
             {/* <PCBViewer modelPath="/models/RiverGaugePCB.glb" fullWidth /> */}
 
-            <h4 className="topic">Physical PCB</h4>
-            <img src="/img/RiverGauge/3DPCB.png" alt="River Gauge PCB" />
+            <h4 className="topic">PCB</h4>
+            <PCBViewer modelPath="/models/RiverGaugePCB.glb" fullWidth />
 
             <h4 className="topic">Physical Sensor Testing</h4>
             <p>

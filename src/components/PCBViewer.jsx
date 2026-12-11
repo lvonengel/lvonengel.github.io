@@ -22,7 +22,7 @@ function PCBModel({ modelPath }) {
     });
   }, [scene]);
 
-  return <primitive object={scene} scale={8} />;
+  return <primitive object={scene} scale={8} rotation-x={Math.PI / 2} />;
 }
 
 export default function PCBViewer({
@@ -116,7 +116,7 @@ export default function PCBViewer({
             dampingFactor={0.08}
             zoomSpeed={0.8}
             autoRotate
-            autoRotateSpeed={0.4}
+            autoRotateSpeed={-0.4}
           />
         </Canvas>
       </div>
