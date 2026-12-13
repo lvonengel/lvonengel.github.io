@@ -7,10 +7,10 @@ import "./App.css";
 const projects = [
   {
     title: "luX-Ray",
-    image: "/img/Luxray/InitialCADZoomedOut.png",
+    image: "/img/Luxray/luxray.png",
     to: "/projects/Luxray",
     type: "hardware",
-    desc: "A robotic machine that automates the radiation emissions survey for assembled Lumafield CT scanners.",
+    desc: "A 200ft^3 5-axis gantry system that automates the radiation emissions survey for assembled Lumafield CT scanners.",
     tags: ["Leadership", "Altium", "Robotics", "Automation"],
   },
   {

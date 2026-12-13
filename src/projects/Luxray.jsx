@@ -1,5 +1,9 @@
+import "./projects.css";
 import PCBViewer from "../components/PCBViewer";
 import ProjectHeader from "../components/ProjectHeader";
+
+const LUXRAY_SLIDES_EMBED_URL =
+  "https://docs.google.com/presentation/d/1UtOfeGN1yZrTWmbutOzvSv_QIrOEfHaBxjbP2yc92Bc/embed?start=false&loop=false";
 
 export default function Luxray() {
   return (
@@ -7,7 +11,7 @@ export default function Luxray() {
       {/* Introduction */}
       <ProjectHeader
         title="luX-Ray"
-        image="/img/Luxray/InitialCAD.png"
+        image="/img/Luxray/luxray_real.jpg"
         role="Electrical and Computer Technical Lead"
         timeline="July 2026 – December 2026"
         tools={["Leadership", "Altium", "Robotics"]}
@@ -50,25 +54,23 @@ export default function Luxray() {
             <h4 className="topic">PCB Designs</h4>
 
             <p>
-              The electrical system consists of two boards. The main board
-              handles control for the xyz linear motors, limit switches, USB-C
-              connection to the app, E-stop, and LED tower. The second board is
-              placed on the end effector and manages the rotational movement,
-              IMU, distance sensor, and radeye data. These two boards will
-              communicate through CAN and all wiring will be carried in cable
-              chain.
+              The core part of the electrical system consists of two boards. The
+              main board handles control for the xyz linear motors, limit
+              switches, USB-C connection to the app, E-stop, and LED tower. The
+              second board is placed on the end effector and manages the
+              rotational movement, IMU, distance sensor, and radeye data. These
+              two boards communicate through CAN, sending all data eventually to
+              the app.
+            </p>
+            <p>
+              Since all wiring was located on the top part of the frame, over
+              120ft was routed through cable chain.
             </p>
             <h4 className="topic">Main PCB</h4>
             <PCBViewer modelPath="/models/MainboardPCB.glb" fullWidth />
 
             <h4 className="topic">Motorboard PCB</h4>
             <PCBViewer modelPath="/models/MotorboardPCB.glb" fullWidth />
-
-            {/* <h4 className="topic">Physical PCB</h4>
-            <div className="image-row">
-              <img src="/img/GCE/MainPCBFront.jpg" alt="Main PCB front" />
-              <img src="/img/GCE/MainPCBBack.jpg" alt="Main PCB back" />
-            </div> */}
           </div>
         </div>
 
@@ -77,41 +79,13 @@ export default function Luxray() {
           <h3 className="subheading">Final Result</h3>
           <div className="part-body">
             <h4 className="topic">Overview</h4>
-            <p>
-              This project is still ongoing and will be updated when it is
-              finished.
-            </p>
-            {/* <div className="slides-container">
+            <div className="slides-container">
               <iframe
-                src={GCE_SLIDES_EMBED_URL}
-                title="GCE Project Slides"
+                src={LUXRAY_SLIDES_EMBED_URL}
+                title="luX-Ray Project Slides"
                 allowFullScreen
               ></iframe>
-            </div> */}
-
-            {/* <h4 className="topic">Built Assembly</h4>
-
-            <div className="columns">
-              <img
-                src="/img/GCE/FinalLower.png"
-                style={{ height: "400px", width: "auto" }}
-              />
             </div>
-
-            <h4 className="topic">Final Report</h4>
-            <p>
-              This document was delivered to the client as the final reference,
-              outlining all design decisions and providing the information
-              needed to confidently operate the system.
-              <br /> <br />
-              The electrical design begins on page 13.
-            </p>
-            <div className="pdf-container">
-              <iframe
-                src="/img/GCE/GCE_Hardware_Final_Report.pdf#zoom=100"
-                title="GCE Final Report PDF"
-              ></iframe>
-            </div> */}
           </div>
         </div>
       </section>
